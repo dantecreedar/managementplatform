@@ -1,0 +1,6 @@
+<svg width="220" height="72" viewBox="0 0 220 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="218" height="70" rx="16" fill="#0B0D10" stroke="#2F3740"/>
+  <path d="M57 35C57.7 30.6 61 27.2 65 26.5C65.1 30.9 61.7 34.8 57 35ZM65 38.3C62.8 38.2 60.9 39.6 59.8 39.6C58.7 39.6 57 38.4 55 38.4C50.7 38.5 46.8 41.1 44.6 44.9C40.1 52.6 43.4 64 47.8 70C50 73 52.5 76.3 55.8 76.1C58.9 76 60 74.1 63.8 74.1C67.6 74.1 68.6 76.1 71.9 76C75.3 75.9 77.4 73 79.5 70C82 66.4 83 62.8 83 62.6C82.9 62.6 76.4 60 76.3 52.4C76.2 46.1 81.5 43.1 81.7 43C78.7 38.7 73.9 38.2 72.3 38.1C68.2 37.8 64.8 40.4 65 38.3Z" fill="white" transform="translate(0 -14) scale(0.45) translate(58 39)"/>
+  <text x="86" y="28" fill="#B4BDC8" font-family="Arial, sans-serif" font-size="11">Descargar en</text>
+  <text x="86" y="48" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="700">App Store</text>
+</svg>
