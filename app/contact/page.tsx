@@ -18,11 +18,11 @@ export default function ContactPage() {
       />
       <div className="mb-6 overflow-hidden rounded-[1.8rem] border border-black/[0.08] shadow-soft dark:border-white/[0.14]">
         <Image
-          src="/contact-orbit.svg"
-          alt="Visual abstracto de canales de contacto"
+          src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=1600"
+          alt="Persona trabajando en laptop durante una reunión profesional"
           width={1000}
           height={520}
-          className="h-auto w-full"
+          className="h-[320px] w-full object-cover sm:h-[420px]"
         />
       </div>
       <ContactChannels />

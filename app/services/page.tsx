@@ -20,11 +20,11 @@ export default function ServicesPage() {
       />
       <div className="mb-8 overflow-hidden rounded-[1.8rem] border border-black/[0.08] shadow-soft dark:border-white/[0.14]">
         <Image
-          src="/services-network.svg"
-          alt="Mapa visual de servicios integrados"
+          src="https://images.pexels.com/photos/3182763/pexels-photo-3182763.jpeg?auto=compress&cs=tinysrgb&w=1600"
+          alt="Equipo profesional colaborando en una mesa de trabajo"
           width={1200}
           height={640}
-          className="h-auto w-full"
+          className="h-[340px] w-full object-cover sm:h-[420px]"
         />
       </div>
       <div className="grid gap-5 md:grid-cols-2">

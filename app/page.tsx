@@ -25,10 +25,13 @@ export default function HomePage() {
             Project Manager | Software Engineer | Contractor
           </p>
           <h1 className="text-4xl font-semibold tracking-tight text-graphite-900 sm:text-5xl lg:text-6xl dark:text-zinc-50">
-            Liderazgo técnico y visión ejecutiva para construir operaciones de alto impacto.
+            Brian Galli
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-graphite-700 sm:text-lg dark:text-zinc-200">
-            Perfil híbrido que conecta gestión, backend, cloud e infraestructura para transformar estrategia en ejecución medible.
+            Soy un perfil híbrido que integra gestión ejecutiva, ingeniería de software y estrategia de negocio para convertir visión en resultados concretos.
+          </p>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-graphite-700 sm:text-base dark:text-zinc-200">
+            Lidero proyectos complejos de punta a punta: desde la arquitectura técnica hasta la ejecución operativa, con foco en impacto real y decisiones medibles.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/projects" className="rounded-2xl bg-brand-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-brand-500">
@@ -57,7 +60,7 @@ export default function HomePage() {
             </div>
             <div className="mt-4 grid grid-cols-2 gap-3 text-sm">
               <div className="rounded-2xl bg-black/[0.035] p-3 dark:bg-white/[0.10]">
-                <p className="font-semibold text-brand-800 dark:text-brand-200">+12 años</p>
+                <p className="font-semibold text-brand-800 dark:text-brand-200">+8 años</p>
                 <p className="text-graphite-700 dark:text-zinc-200">Liderando entregas</p>
               </div>
               <div className="rounded-2xl bg-black/[0.035] p-3 dark:bg-white/[0.10]">

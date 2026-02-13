@@ -25,7 +25,7 @@ const channels: Channel[] = [
   {
     name: "LinkedIn",
     label: "Perfil profesional",
-    href: "https://www.linkedin.com",
+    href: "https://www.linkedin.com/in/briangalli-dev/",
     action: "Ver perfil",
     icon: (
       <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" aria-hidden="true">
